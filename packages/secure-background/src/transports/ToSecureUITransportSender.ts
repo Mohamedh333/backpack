@@ -20,7 +20,7 @@ import type {
 
 const logger = getLogger("secure-ui ToSecureUITransportSender");
 
-// Forwarder does not set its own origin and instead expects a origin to exist on the request.
+// Forwarder does not set its own origin and instead expects an origin to exist on the request.
 export class ToSecureUITransportSender<
   X extends SECURE_EVENTS,
   R extends SecureRequestType = undefined
